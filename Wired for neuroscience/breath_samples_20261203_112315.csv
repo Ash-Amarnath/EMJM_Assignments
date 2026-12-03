@@ -1,0 +1,1 @@
+timestamp_iso,elapsed_s,mode,trial,guided_phase,ax_mps2,ay_mps2,az_mps2,gx_dps,gy_dps,gz_dps,gyro_norm_dps,marker,accel_jerk_m_s3,projected_filtered,normalized_signal,prediction,confidence,bpm

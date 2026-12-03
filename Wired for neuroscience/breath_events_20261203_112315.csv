@@ -1,0 +1,4 @@
+timestamp_iso,event,trial,bpm,breath_count,detail
+2026-12-03T11:23:15.516,SESSION_START,1,0.0,0,Awaiting ESP32 sensor stream
+2026-12-03T11:24:46.944,CALIBRATION_START,1,0.0,0,Trial 1/5: BREATHE IN
+2026-12-03T11:25:57.422,SESSION_END,1,0.0,0,Files closed
